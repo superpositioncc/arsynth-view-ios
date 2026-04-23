@@ -1,0 +1,762 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1BB03F8F5EF4438590173321 /* SCNRecorder in Frameworks */ = {isa = PBXBuildFile; productRef = 90603E3854634AF8BFCEAB41 /* SCNRecorder */; };
+		250F2F6C2B27276700D127D5 /* Definitions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250F2F6B2B27276700D127D5 /* Definitions.swift */; };
+		250F2F6D2B27276700D127D5 /* Definitions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250F2F6B2B27276700D127D5 /* Definitions.swift */; };
+		2518D9B02B62A6DC009445D3 /* IntroductionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2518D9AF2B62A6DC009445D3 /* IntroductionView.swift */; };
+		2518D9B12B62A6DC009445D3 /* IntroductionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2518D9AF2B62A6DC009445D3 /* IntroductionView.swift */; };
+		2518D9B32B62A722009445D3 /* QRScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2518D9B22B62A722009445D3 /* QRScannerView.swift */; };
+		2518D9B42B62A722009445D3 /* QRScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2518D9B22B62A722009445D3 /* QRScannerView.swift */; };
+		25578F0A2B2744D8009B7C17 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 25578F092B2744D8009B7C17 /* Supabase */; };
+		256008652B83B0F0003B1130 /* CodeScanner in Frameworks */ = {isa = PBXBuildFile; productRef = 256008642B83B0F0003B1130 /* CodeScanner */; };
+		256008672B83B116003B1130 /* CodeScanner in Frameworks */ = {isa = PBXBuildFile; productRef = 256008662B83B116003B1130 /* CodeScanner */; };
+		25671D2E2F854AF60011DF65 /* Icon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 25671D2D2F854AF60011DF65 /* Icon.icon */; };
+		25671D2F2F854AF60011DF65 /* Icon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 25671D2D2F854AF60011DF65 /* Icon.icon */; };
+		2570A4282DBA727700D980D1 /* SceneDescriptionUpgrader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2570A4272DBA727700D980D1 /* SceneDescriptionUpgrader.swift */; };
+		2570A4292DBA727700D980D1 /* SceneDescriptionUpgrader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2570A4272DBA727700D980D1 /* SceneDescriptionUpgrader.swift */; };
+		2570A42C2DBA7BC400D980D1 /* upgrade.js in Resources */ = {isa = PBXBuildFile; fileRef = 2570A42B2DBA7BC400D980D1 /* upgrade.js */; };
+		2570A42D2DBA7BC400D980D1 /* upgrade.js in Resources */ = {isa = PBXBuildFile; fileRef = 2570A42B2DBA7BC400D980D1 /* upgrade.js */; };
+		2571D6A12B62ABDE002D7D61 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 2571D6A02B62ABDE002D7D61 /* Supabase */; };
+		2571D6A32B62ADDB002D7D61 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2571D6A22B62ADDB002D7D61 /* MainView.swift */; };
+		2571D6A42B62ADDB002D7D61 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2571D6A22B62ADDB002D7D61 /* MainView.swift */; };
+		257BBF9C2ADD369300AC1292 /* arsynth_view_ios_app_clipApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 257BBF9B2ADD369300AC1292 /* arsynth_view_ios_app_clipApp.swift */; };
+		257BBFA82ADD369400AC1292 /* arsynth-view-ios-app-clip.app in Embed App Clips */ = {isa = PBXBuildFile; fileRef = 257BBF992ADD369300AC1292 /* arsynth-view-ios-app-clip.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		257BBFAD2ADD36BA00AC1292 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F590312ACC2FC500A84C73 /* ContentView.swift */; };
+		257BBFAF2ADD36C800AC1292 /* ARView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F590402ACC301500A84C73 /* ARView.swift */; };
+		257BBFB12ADD36CF00AC1292 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F590462ACC3A6900A84C73 /* Config.swift */; };
+		259AA3862B836EF000F2934C /* Drivers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 259AA3852B836EF000F2934C /* Drivers.swift */; };
+		259AA3872B836EF000F2934C /* Drivers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 259AA3852B836EF000F2934C /* Drivers.swift */; };
+		25A3DB172F729A5D0056E0E2 /* SandboxWarmup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25A3DB162F729A5D0056E0E2 /* SandboxWarmup.swift */; };
+		25A3DB182F729A5D0056E0E2 /* SandboxWarmup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25A3DB162F729A5D0056E0E2 /* SandboxWarmup.swift */; };
+		25DCC57C2D6F320C0049DF24 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 25F590332ACC2FC600A84C73 /* Assets.xcassets */; };
+		25DCC57F2D6F33070049DF24 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 25DCC57E2D6F33070049DF24 /* Preview Assets.xcassets */; };
+		25DCC5802D6F33070049DF24 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 25DCC57E2D6F33070049DF24 /* Preview Assets.xcassets */; };
+		25DCC5822D6F46E30049DF24 /* SquircleShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25DCC5812D6F46E30049DF24 /* SquircleShape.swift */; };
+		25DCC5832D6F46E30049DF24 /* SquircleShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25DCC5812D6F46E30049DF24 /* SquircleShape.swift */; };
+		25DCC5852D6F7B850049DF24 /* VisualEffectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25DCC5842D6F7B850049DF24 /* VisualEffectView.swift */; };
+		25DCC5862D6F7B850049DF24 /* VisualEffectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25DCC5842D6F7B850049DF24 /* VisualEffectView.swift */; };
+		25F590302ACC2FC500A84C73 /* arsynth_view_iosApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F5902F2ACC2FC500A84C73 /* arsynth_view_iosApp.swift */; };
+		25F590322ACC2FC500A84C73 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F590312ACC2FC500A84C73 /* ContentView.swift */; };
+		25F590342ACC2FC600A84C73 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 25F590332ACC2FC600A84C73 /* Assets.xcassets */; };
+		25F590412ACC301500A84C73 /* ARView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F590402ACC301500A84C73 /* ARView.swift */; };
+		25F590472ACC3A6900A84C73 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F590462ACC3A6900A84C73 /* Config.swift */; };
+		25RECIND012D7058000049DF /* RecordingIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25RECIND002D7058000049DF /* RecordingIndicatorView.swift */; };
+		25RECIND022D7058000049DF /* RecordingIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25RECIND002D7058000049DF /* RecordingIndicatorView.swift */; };
+		25RECMGR012D7057000049DF /* ARRecordingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25RECMGR002D7057000049DF /* ARRecordingManager.swift */; };
+		25RECMGR022D7057000049DF /* ARRecordingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25RECMGR002D7057000049DF /* ARRecordingManager.swift */; };
+		25RECORD012D7056000049DF /* RecordButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25RECORD002D7056000049DF /* RecordButton.swift */; };
+		25RECORD022D7056000049DF /* RecordButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25RECORD002D7056000049DF /* RecordButton.swift */; };
+		CCACBDB4D5E44ACBA433BD8F /* SCNRecorder in Frameworks */ = {isa = PBXBuildFile; productRef = C060AACBF937400CBE3FDDD6 /* SCNRecorder */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		257BBFA62ADD369400AC1292 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 25F590242ACC2FC500A84C73 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 257BBF982ADD369300AC1292;
+			remoteInfo = "arsynth-view-ios-app-clip";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		257BBFA92ADD369400AC1292 /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+				257BBFA82ADD369400AC1292 /* arsynth-view-ios-app-clip.app in Embed App Clips */,
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		250F2F6B2B27276700D127D5 /* Definitions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Definitions.swift; sourceTree = "<group>"; };
+		2518D9AF2B62A6DC009445D3 /* IntroductionView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = IntroductionView.swift; sourceTree = "<group>"; };
+		2518D9B22B62A722009445D3 /* QRScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRScannerView.swift; sourceTree = "<group>"; };
+		25671D2D2F854AF60011DF65 /* Icon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = Icon.icon; sourceTree = "<group>"; };
+		2570A4272DBA727700D980D1 /* SceneDescriptionUpgrader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDescriptionUpgrader.swift; sourceTree = "<group>"; };
+		2570A42B2DBA7BC400D980D1 /* upgrade.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = upgrade.js; sourceTree = "<group>"; };
+		2571D6A22B62ADDB002D7D61 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		257BBF992ADD369300AC1292 /* arsynth-view-ios-app-clip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "arsynth-view-ios-app-clip.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		257BBF9B2ADD369300AC1292 /* arsynth_view_ios_app_clipApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = arsynth_view_ios_app_clipApp.swift; sourceTree = "<group>"; };
+		257BBFA42ADD369400AC1292 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		257BBFA52ADD369400AC1292 /* arsynth_view_ios_app_clip.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = arsynth_view_ios_app_clip.entitlements; sourceTree = "<group>"; };
+		257BBFB72ADD396200AC1292 /* arsynth-view-ios.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "arsynth-view-ios.entitlements"; sourceTree = "<group>"; };
+		259AA3852B836EF000F2934C /* Drivers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Drivers.swift; sourceTree = "<group>"; };
+		25A3DB162F729A5D0056E0E2 /* SandboxWarmup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandboxWarmup.swift; sourceTree = "<group>"; };
+		25DCC57E2D6F33070049DF24 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		25DCC5812D6F46E30049DF24 /* SquircleShape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SquircleShape.swift; sourceTree = "<group>"; };
+		25DCC5842D6F7B850049DF24 /* VisualEffectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisualEffectView.swift; sourceTree = "<group>"; };
+		25F5902C2ACC2FC500A84C73 /* arsynth-view-ios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "arsynth-view-ios.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		25F5902F2ACC2FC500A84C73 /* arsynth_view_iosApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = arsynth_view_iosApp.swift; sourceTree = "<group>"; };
+		25F590312ACC2FC500A84C73 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		25F590332ACC2FC600A84C73 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		25F590402ACC301500A84C73 /* ARView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARView.swift; sourceTree = "<group>"; };
+		25F590462ACC3A6900A84C73 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		25F749462B69437E001ECA23 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		25RECIND002D7058000049DF /* RecordingIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingIndicatorView.swift; sourceTree = "<group>"; };
+		25RECMGR002D7057000049DF /* ARRecordingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARRecordingManager.swift; sourceTree = "<group>"; };
+		25RECORD002D7056000049DF /* RecordButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordButton.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		257BBF962ADD369300AC1292 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				256008672B83B116003B1130 /* CodeScanner in Frameworks */,
+				25578F0A2B2744D8009B7C17 /* Supabase in Frameworks */,
+				1BB03F8F5EF4438590173321 /* SCNRecorder in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25F590292ACC2FC500A84C73 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				256008652B83B0F0003B1130 /* CodeScanner in Frameworks */,
+				2571D6A12B62ABDE002D7D61 /* Supabase in Frameworks */,
+				CCACBDB4D5E44ACBA433BD8F /* SCNRecorder in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2570A42A2DBA7BAB00D980D1 /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				2570A42B2DBA7BC400D980D1 /* upgrade.js */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		257BBF9A2ADD369300AC1292 /* arsynth-view-ios-app-clip */ = {
+			isa = PBXGroup;
+			children = (
+				257BBF9B2ADD369300AC1292 /* arsynth_view_ios_app_clipApp.swift */,
+				257BBFA42ADD369400AC1292 /* Info.plist */,
+				257BBFA52ADD369400AC1292 /* arsynth_view_ios_app_clip.entitlements */,
+			);
+			path = "arsynth-view-ios-app-clip";
+			sourceTree = "<group>";
+		};
+		257BBFB42ADD373000AC1292 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		25F590232ACC2FC500A84C73 = {
+			isa = PBXGroup;
+			children = (
+				25671D2D2F854AF60011DF65 /* Icon.icon */,
+				25F5902E2ACC2FC500A84C73 /* arsynth-view-ios */,
+				257BBF9A2ADD369300AC1292 /* arsynth-view-ios-app-clip */,
+				25F5902D2ACC2FC500A84C73 /* Products */,
+				257BBFB42ADD373000AC1292 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		25F5902D2ACC2FC500A84C73 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				25F5902C2ACC2FC500A84C73 /* arsynth-view-ios.app */,
+				257BBF992ADD369300AC1292 /* arsynth-view-ios-app-clip.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		25F5902E2ACC2FC500A84C73 /* arsynth-view-ios */ = {
+			isa = PBXGroup;
+			children = (
+				25A3DB162F729A5D0056E0E2 /* SandboxWarmup.swift */,
+				2570A42A2DBA7BAB00D980D1 /* lib */,
+				25F749462B69437E001ECA23 /* Info.plist */,
+				25F590402ACC301500A84C73 /* ARView.swift */,
+				25F590312ACC2FC500A84C73 /* ContentView.swift */,
+				2518D9AF2B62A6DC009445D3 /* IntroductionView.swift */,
+				2571D6A22B62ADDB002D7D61 /* MainView.swift */,
+				2518D9B22B62A722009445D3 /* QRScannerView.swift */,
+				257BBFB72ADD396200AC1292 /* arsynth-view-ios.entitlements */,
+				25F5902F2ACC2FC500A84C73 /* arsynth_view_iosApp.swift */,
+				25F590332ACC2FC600A84C73 /* Assets.xcassets */,
+				25F590462ACC3A6900A84C73 /* Config.swift */,
+				250F2F6B2B27276700D127D5 /* Definitions.swift */,
+				259AA3852B836EF000F2934C /* Drivers.swift */,
+				25DCC57E2D6F33070049DF24 /* Preview Assets.xcassets */,
+				25DCC5812D6F46E30049DF24 /* SquircleShape.swift */,
+				25DCC5842D6F7B850049DF24 /* VisualEffectView.swift */,
+				2570A4272DBA727700D980D1 /* SceneDescriptionUpgrader.swift */,
+				25RECORD002D7056000049DF /* RecordButton.swift */,
+				25RECMGR002D7057000049DF /* ARRecordingManager.swift */,
+				25RECIND002D7058000049DF /* RecordingIndicatorView.swift */,
+			);
+			path = "arsynth-view-ios";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		257BBF982ADD369300AC1292 /* arsynth-view-ios-app-clip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 257BBFAC2ADD369400AC1292 /* Build configuration list for PBXNativeTarget "arsynth-view-ios-app-clip" */;
+			buildPhases = (
+				257BBF952ADD369300AC1292 /* Sources */,
+				257BBF962ADD369300AC1292 /* Frameworks */,
+				257BBF972ADD369300AC1292 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "arsynth-view-ios-app-clip";
+			packageProductDependencies = (
+				25578F092B2744D8009B7C17 /* Supabase */,
+				256008662B83B116003B1130 /* CodeScanner */,
+			);
+			productName = "arsynth-view-ios-app-clip";
+			productReference = 257BBF992ADD369300AC1292 /* arsynth-view-ios-app-clip.app */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
+		};
+		25F5902B2ACC2FC500A84C73 /* arsynth-view-ios */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 25F5903A2ACC2FC600A84C73 /* Build configuration list for PBXNativeTarget "arsynth-view-ios" */;
+			buildPhases = (
+				25F590282ACC2FC500A84C73 /* Sources */,
+				25F590292ACC2FC500A84C73 /* Frameworks */,
+				25F5902A2ACC2FC500A84C73 /* Resources */,
+				257BBFA92ADD369400AC1292 /* Embed App Clips */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				257BBFA72ADD369400AC1292 /* PBXTargetDependency */,
+			);
+			name = "arsynth-view-ios";
+			packageProductDependencies = (
+				2571D6A02B62ABDE002D7D61 /* Supabase */,
+				256008642B83B0F0003B1130 /* CodeScanner */,
+			);
+			productName = "arsynth-view-ios";
+			productReference = 25F5902C2ACC2FC500A84C73 /* arsynth-view-ios.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		25F590242ACC2FC500A84C73 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					257BBF982ADD369300AC1292 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					25F5902B2ACC2FC500A84C73 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 25F590272ACC2FC500A84C73 /* Build configuration list for PBXProject "arsynth-view-ios" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 25F590232ACC2FC500A84C73;
+			packageReferences = (
+				25578F062B27448C009B7C17 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+				256008632B83B0F0003B1130 /* XCRemoteSwiftPackageReference "CodeScanner" */,
+				D45ACEBC01AA4FF0A9D04E52 /* XCRemoteSwiftPackageReference "SCNRecorder" */,
+			);
+			productRefGroup = 25F5902D2ACC2FC500A84C73 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				25F5902B2ACC2FC500A84C73 /* arsynth-view-ios */,
+				257BBF982ADD369300AC1292 /* arsynth-view-ios-app-clip */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		257BBF972ADD369300AC1292 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25DCC5802D6F33070049DF24 /* Preview Assets.xcassets in Resources */,
+				25671D2F2F854AF60011DF65 /* Icon.icon in Resources */,
+				2570A42D2DBA7BC400D980D1 /* upgrade.js in Resources */,
+				25DCC57C2D6F320C0049DF24 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25F5902A2ACC2FC500A84C73 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25DCC57F2D6F33070049DF24 /* Preview Assets.xcassets in Resources */,
+				25671D2E2F854AF60011DF65 /* Icon.icon in Resources */,
+				2570A42C2DBA7BC400D980D1 /* upgrade.js in Resources */,
+				25F590342ACC2FC600A84C73 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		257BBF952ADD369300AC1292 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25RECORD022D7056000049DF /* RecordButton.swift in Sources */,
+				25RECMGR022D7057000049DF /* ARRecordingManager.swift in Sources */,
+				25RECIND022D7058000049DF /* RecordingIndicatorView.swift in Sources */,
+				257BBFAD2ADD36BA00AC1292 /* ContentView.swift in Sources */,
+				25DCC5832D6F46E30049DF24 /* SquircleShape.swift in Sources */,
+				257BBFAF2ADD36C800AC1292 /* ARView.swift in Sources */,
+				2571D6A42B62ADDB002D7D61 /* MainView.swift in Sources */,
+				259AA3872B836EF000F2934C /* Drivers.swift in Sources */,
+				257BBF9C2ADD369300AC1292 /* arsynth_view_ios_app_clipApp.swift in Sources */,
+				25A3DB172F729A5D0056E0E2 /* SandboxWarmup.swift in Sources */,
+				25DCC5862D6F7B850049DF24 /* VisualEffectView.swift in Sources */,
+				257BBFB12ADD36CF00AC1292 /* Config.swift in Sources */,
+				2518D9B42B62A722009445D3 /* QRScannerView.swift in Sources */,
+				2570A4292DBA727700D980D1 /* SceneDescriptionUpgrader.swift in Sources */,
+				2518D9B12B62A6DC009445D3 /* IntroductionView.swift in Sources */,
+				250F2F6D2B27276700D127D5 /* Definitions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25F590282ACC2FC500A84C73 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25RECORD012D7056000049DF /* RecordButton.swift in Sources */,
+				25RECMGR012D7057000049DF /* ARRecordingManager.swift in Sources */,
+				25RECIND012D7058000049DF /* RecordingIndicatorView.swift in Sources */,
+				25F590322ACC2FC500A84C73 /* ContentView.swift in Sources */,
+				25DCC5822D6F46E30049DF24 /* SquircleShape.swift in Sources */,
+				25F590302ACC2FC500A84C73 /* arsynth_view_iosApp.swift in Sources */,
+				2571D6A32B62ADDB002D7D61 /* MainView.swift in Sources */,
+				259AA3862B836EF000F2934C /* Drivers.swift in Sources */,
+				25F590412ACC301500A84C73 /* ARView.swift in Sources */,
+				25A3DB182F729A5D0056E0E2 /* SandboxWarmup.swift in Sources */,
+				25DCC5852D6F7B850049DF24 /* VisualEffectView.swift in Sources */,
+				25F590472ACC3A6900A84C73 /* Config.swift in Sources */,
+				2518D9B32B62A722009445D3 /* QRScannerView.swift in Sources */,
+				2570A4282DBA727700D980D1 /* SceneDescriptionUpgrader.swift in Sources */,
+				2518D9B02B62A6DC009445D3 /* IntroductionView.swift in Sources */,
+				250F2F6C2B27276700D127D5 /* Definitions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		257BBFA72ADD369400AC1292 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 257BBF982ADD369300AC1292 /* arsynth-view-ios-app-clip */;
+			targetProxy = 257BBFA62ADD369400AC1292 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		257BBFAA2ADD369400AC1292 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Icon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "arsynth-view-ios-app-clip/arsynth_view_ios_app_clip.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "arsynth-view-ios/Preview\\ Assets.xcassets";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "arsynth-view-ios-app-clip/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = ARSynth;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app needs access to your camera for AR to work.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSLocationUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs access to your microphone to record audio with your AR videos.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "This app needs access to save recorded AR videos to your photo library.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.3.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "cc.superposition.arsynth-view-ios.Clip";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		257BBFAB2ADD369400AC1292 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Icon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "arsynth-view-ios-app-clip/arsynth_view_ios_app_clip.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "arsynth-view-ios/Preview\\ Assets.xcassets";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "arsynth-view-ios-app-clip/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = ARSynth;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app needs access to your camera for AR to work.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSLocationUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs access to your microphone to record audio with your AR videos.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "This app needs access to save recorded AR videos to your photo library.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.3.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "cc.superposition.arsynth-view-ios.Clip";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		25F590382ACC2FC600A84C73 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		25F590392ACC2FC600A84C73 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		25F5903B2ACC2FC600A84C73 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Icon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "arsynth-view-ios/arsynth-view-ios.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "arsynth-view-ios/Preview\\ Assets.xcassets";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "arsynth-view-ios/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = ARSynth;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app needs access to your camera for AR to work.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSLocationUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs access to your microphone to record audio with your AR videos.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "This app needs access to save recorded AR videos to your photo library.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.3.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "cc.superposition.arsynth-view-ios";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		25F5903C2ACC2FC600A84C73 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Icon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "arsynth-view-ios/arsynth-view-ios.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "arsynth-view-ios/Preview\\ Assets.xcassets";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "arsynth-view-ios/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = ARSynth;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app needs access to your camera for AR to work.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSLocationUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This app needs access to your compass for AR to work.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs access to your microphone to record audio with your AR videos.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "This app needs access to save recorded AR videos to your photo library.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.3.2;
+				PRODUCT_BUNDLE_IDENTIFIER = "cc.superposition.arsynth-view-ios";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		257BBFAC2ADD369400AC1292 /* Build configuration list for PBXNativeTarget "arsynth-view-ios-app-clip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				257BBFAA2ADD369400AC1292 /* Debug */,
+				257BBFAB2ADD369400AC1292 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		25F590272ACC2FC500A84C73 /* Build configuration list for PBXProject "arsynth-view-ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25F590382ACC2FC600A84C73 /* Debug */,
+				25F590392ACC2FC600A84C73 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		25F5903A2ACC2FC600A84C73 /* Build configuration list for PBXNativeTarget "arsynth-view-ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25F5903B2ACC2FC600A84C73 /* Debug */,
+				25F5903C2ACC2FC600A84C73 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		25578F062B27448C009B7C17 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase-community/supabase-swift.git";
+			requirement = {
+				kind = exactVersion;
+				version = 2.2.0;
+			};
+		};
+		256008632B83B0F0003B1130 /* XCRemoteSwiftPackageReference "CodeScanner" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/twostraws/CodeScanner";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.3.3;
+			};
+		};
+		D45ACEBC01AA4FF0A9D04E52 /* XCRemoteSwiftPackageReference "SCNRecorder" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/gorastudio/SCNRecorder";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.9.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		25578F092B2744D8009B7C17 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25578F062B27448C009B7C17 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		256008642B83B0F0003B1130 /* CodeScanner */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 256008632B83B0F0003B1130 /* XCRemoteSwiftPackageReference "CodeScanner" */;
+			productName = CodeScanner;
+		};
+		256008662B83B116003B1130 /* CodeScanner */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 256008632B83B0F0003B1130 /* XCRemoteSwiftPackageReference "CodeScanner" */;
+			productName = CodeScanner;
+		};
+		2571D6A02B62ABDE002D7D61 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25578F062B27448C009B7C17 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		90603E3854634AF8BFCEAB41 /* SCNRecorder */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D45ACEBC01AA4FF0A9D04E52 /* XCRemoteSwiftPackageReference "SCNRecorder" */;
+			productName = SCNRecorder;
+		};
+		C060AACBF937400CBE3FDDD6 /* SCNRecorder */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D45ACEBC01AA4FF0A9D04E52 /* XCRemoteSwiftPackageReference "SCNRecorder" */;
+			productName = SCNRecorder;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 25F590242ACC2FC500A84C73 /* Project object */;
+}
